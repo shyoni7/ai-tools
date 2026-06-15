@@ -223,7 +223,7 @@
     </div>
     <div class="stats">
       <div class="stat"><b id="toolCount">0</b><span>כלים נבחרים</span></div>
-      <div class="stat"><b>5</b><span>קטגוריות</span></div>
+      <div class="stat"><b>6</b><span>קטגוריות</span></div>
       <div class="stat"><b>100%</b><span>קישורים ישירים</span></div>
     </div>
   </div>
@@ -269,7 +269,8 @@ const CATEGORIES = [
   {id:"media",    name:"מדיה — תמונות וסרטונים", short:"מדיה",      color:"#EC4899", icon:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5L9 20"/>', desc:"יצירת תמונות וסרטונים מטקסט, עריכה, אווטארים וקריינות קולית — סטודיו יצירה שלם."},
   {id:"slides",   name:"מצגות",               short:"מצגות",     color:"#F59E0B", icon:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>', desc:"בניית מצגות מקצועיות מטקסט תוך שניות — עיצוב, מבנה ותמונות אוטומטית."},
   {id:"code",     name:"כתיבת קוד",            short:"קוד",       color:"#10B981", icon:'<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>', desc:"עוזרי תכנות שמשלימים, מסבירים ומתקנים קוד בתוך סביבת הפיתוח שלך."},
-  {id:"vibe",     name:"Vibe Coding — אפליקציות", short:"Vibe Coding", color:"#8B5CF6", icon:'<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>', desc:"בונים אפליקציות ואתרים שלמים בעברית פשוטה — בלי לדעת לתכנת. מתאר, וזה נבנה."}
+  {id:"vibe",     name:"Vibe Coding — אפליקציות", short:"Vibe Coding", color:"#8B5CF6", icon:'<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>', desc:"בונים אפליקציות ואתרים שלמים בעברית פשוטה — בלי לדעת לתכנת. מתאר, וזה נבנה."},
+  {id:"components",name:"ספריות קומפוננטות ועיצובים", short:"קומפוננטות", color:"#14B8A6", icon:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/>', desc:"ספריות open‑source עם קומפוננטות ועיצובים מוכנים להעתקה (Copy‑Paste). מקור מצוין לקוד UI איכותי — לבד או יחד עם כלי ה‑Vibe Coding."}
 ];
 
 const TOOLS = [
@@ -413,7 +414,41 @@ const TOOLS = [
   {cat:"vibe", name:"Framer", by:"Framer", logo:"Fr", color:"#0099FF", price:"fp", url:"https://www.framer.com",
    desc:"בונה אתרים מעוצבים ומקצועיים עם AI — מתיאור או מתמונה לאתר חי ומפורסם, ללא כתיבת קוד.",
    pros:["אתרים מעוצבים ללא קוד","פרסום מיידי לאוויר","אנימציות מתקדמות"],
-   uses:["אתרים","נחיתה","פורטפוליו"]}
+   uses:["אתרים","נחיתה","פורטפוליו"]},
+
+  // ===== Components / Open-source libraries =====
+  {cat:"components", name:"21st.dev", by:"21st.dev", logo:"21", color:"#0F172A", price:"fp", url:"https://21st.dev",
+   desc:"„ה‑npm של מהנדסי העיצוב” — רישום קהילתי ענק של קומפוננטות React + Tailwind מוכנות להעתקה ולהתקנה.",
+   pros:["אלפי קומפוננטות מהקהילה","העתקה או התקנה בפקודה אחת","משתלב ישירות עם כלי AI ו‑shadcn"],
+   uses:["React","Tailwind","קומפוננטות"]},
+  {cat:"components", name:"shadcn/ui", by:"shadcn", logo:"sh", color:"#0F172A", price:"f", url:"https://ui.shadcn.com",
+   desc:"הסטנדרט המוביל לקומפוננטות Copy‑Paste. לא ספרייה אלא קוד שאתה מעתיק ומחזיק — שליטה מלאה ונגישות מובנית.",
+   pros:["קוד שלך לחלוטין, ללא תלות","נגישות ועיצוב ברירת מחדל מצוין","תקן שכמעט כל כלי AI מכיר"],
+   uses:["React","Radix","Tailwind"]},
+  {cat:"components", name:"Magic UI", by:"Magic UI", logo:"Mg", color:"#000000", price:"f", url:"https://magicui.design",
+   desc:"150+ קומפוננטות ואפקטים מונפשים ל‑React, Tailwind ו‑Motion. פתוח לקוד וחינמי — אידיאלי לדפי נחיתה מרשימים.",
+   pros:["אנימציות ואפקטים מרהיבים","open‑source וחינמי","משתלב מצוין עם shadcn"],
+   uses:["אנימציות","נחיתה","React"]},
+  {cat:"components", name:"Aceternity UI", by:"Aceternity", logo:"Ac", color:"#6366F1", price:"fp", url:"https://ui.aceternity.com",
+   desc:"קומפוננטות טרנדיות ומונפשות בסגנון מודרני (Tailwind + Motion). מקור פופולרי לאפקטים שגורמים לאתר להיראות יוקרתי.",
+   pros:["עיצובים טרנדיים ומרשימים","אפקטים מתקדמים מוכנים","העתקה ישירה לפרויקט"],
+   uses:["אנימציות","אפקטים","נחיתה"]},
+  {cat:"components", name:"HyperUI", by:"HyperUI", logo:"Hy", color:"#0EA5E9", price:"f", url:"https://www.hyperui.dev",
+   desc:"אוסף קומפוננטות Tailwind חינמי ופתוח לחלוטין — ללא התקנה. פשוט מעתיקים את ה‑HTML ומדביקים בפרויקט.",
+   pros:["חינמי ופתוח לגמרי","ללא התקנה — העתק והדבק","מתאים גם ל‑e‑commerce"],
+   uses:["Tailwind","HTML","מהיר"]},
+  {cat:"components", name:"daisyUI", by:"daisyUI", logo:"dU", color:"#1AD1A5", price:"f", url:"https://daisyui.com",
+   desc:"ספריית הקומפוננטות הפופולרית ביותר ל‑Tailwind. מוסיפה שמות קלאסים נקיים וערכות נושא מוכנות — חוסכת המון קוד.",
+   pros:["קוד נקי וקצר במיוחד","ערכות נושא מוכנות (themes)","open‑source ופלאגין ל‑Tailwind"],
+   uses:["Tailwind","Themes","מהיר"]},
+  {cat:"components", name:"Flowbite", by:"Flowbite", logo:"Fl", color:"#1A56DB", price:"fp", url:"https://flowbite.com",
+   desc:"ספריית קומפוננטות open‑source ל‑Tailwind עם מאות אלמנטים אינטראקטיביים מוכנים — כולל גרסאות ל‑React ו‑Vue.",
+   pros:["מאות קומפוננטות מוכנות","תמיכה ב‑React, Vue ועוד","אלמנטים אינטראקטיביים (JS)"],
+   uses:["Tailwind","React","Vue"]},
+  {cat:"components", name:"React Bits", by:"React Bits", logo:"Rb", color:"#2563EB", price:"f", url:"https://www.reactbits.dev",
+   desc:"אוסף open‑source של קומפוננטות ואנימציות ל‑React, עם דגש על אפקטים יצירתיים וטקסט מונפש — חינמי לחלוטין.",
+   pros:["אנימציות יצירתיות ל‑React","חינמי ופתוח לקוד","העתקה מהירה לפרויקט"],
+   uses:["React","אנימציות","אפקטים"]}
 ];
 
 /* ===== Render ===== */
